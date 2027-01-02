@@ -1,3 +1,5 @@
+Please see: https://github.com/BillMcBridePorting/ISC_Dist for the latest version. 
+
 This is a direct port of Imperial Space Command (ISC) from the original Structured BASIC code so graciously provided by Mr. Kiser a number of years ago. The primary goal of this project is to provide a version of ISC that can be played directly on modern operating systems without the need of virtual machines or other utilities. The secondary goal is to continue to develop the game adding additional features and complexities while keeping the feel of the original game. At this time are are a few additional feature but by and large it is a direct port of the original. See the included documentation for more details. Below some info about the original creators of Imperial Space Command, the original copyright, and a blurb about the game and its authors. 
 
 Original IBM PC version by Edwin M. Kiser and Scott T. Jones
